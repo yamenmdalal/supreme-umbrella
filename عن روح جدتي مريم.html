@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>عن روح جدتي مريم علي الناطور</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --background: #f5f3eb;
+    --card: #fffefa;
+    --green: #536b57;
+    --dark-green: #354b3a;
+    --gold: #b49a65;
+    --text: #41463e;
+    --muted: #85877d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    max-width: 430px;
+    min-width: 320px;
+    margin: 0 auto;
+    overflow-x: hidden;
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Tajawal', sans-serif;
+    line-height: 2;
+}
+
+/* القائمة */
+
+nav {
+    padding: 15px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background: rgba(255,254,250,0.95);
+    border-bottom: 1px solid #e8e3d6;
+}
+
+.logo {
+    color: var(--dark-green);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+nav a {
+    color: var(--green);
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 13px;
+}
+
+/* الواجهة الرئيسية */
+
+.hero {
+    text-align: center;
+    padding: 65px 18px;
+    background: linear-gradient(
+        145deg,
+        #e8ecdf,
+        #f5f3eb,
+        #eee9dc
+    );
+}
+
+.hero h1 {
+    color: var(--dark-green);
+    font-family: 'Amiri', serif;
+    font-size: 29px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #777b70;
+    font-size: 15px;
+}
+
+/* العناوين */
+
+.section-title {
+    text-align: center;
+    margin: 50px 0 30px;
+    padding: 0 10px;
+}
+
+.section-title h2 {
+    color: var(--dark-green);
+    font-family: 'Amiri', serif;
+    font-size: 27px;
+}
+
+.section-title p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.line {
+    width: 65px;
+    height: 3px;
+    background: var(--gold);
+    margin: 12px auto;
+    border-radius: 5px;
+}
+
+/* سورة الفاتحة */
+
+.fatiha-section {
+    padding: 20px 15px 45px;
+    text-align: center;
+    background: var(--background);
+}
+
+.fatiha-card {
+    background: var(--card);
+    border: 1px solid #e5dfce;
+    border-radius: 18px;
+    padding: 28px 15px;
+    width: 100%;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+.fatiha-intro {
+    color: var(--gold);
+    font-family: 'Amiri', serif;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.fatiha-text {
+    font-family: 'Amiri', serif;
+    color: var(--dark-green);
+    font-size: 23px;
+    line-height: 1.9;
+}
+
+.fatiha-end {
+    color: var(--gold);
+    font-family: 'Amiri', serif;
+    font-size: 25px;
+    margin-top: 25px;
+}
+
+.fatiha-note {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* الأدعية */
+
+.duas {
+    width: 92%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.dua-card {
+    background: var(--card);
+    padding: 23px 19px;
+    border-radius: 15px;
+    border: 1px solid #e9e5d9;
+    box-shadow: 0 4px 15px #00000005;
+    transition: 0.3s;
+}
+
+.dua-number {
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.dua-card h3 {
+    color: var(--green);
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.dua-card p {
+    font-family: 'Amiri', serif;
+    font-size: 20px;
+    line-height: 2.1;
+}
+
+/* الدعاء الختامي */
+
+.final-dua {
+    text-align: center;
+    padding: 50px 18px;
+}
+
+.final-dua h2 {
+    font-family: 'Amiri', serif;
+    font-size: 27px;
+    color: var(--dark-green);
+}
+
+.final-dua p {
+    margin: 20px auto;
+    font-family: 'Amiri', serif;
+    font-size: 21px;
+    line-height: 2.2;
+}
+
+/* نهاية الموقع */
+
+footer {
+    background: var(--dark-green);
+    color: #f5f3eb;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+footer p {
+    font-size: 15px;
+}
+
+footer span {
+    color: #d9c69a;
+}
+
+/* الشاشات الصغيرة */
+
+@media (max-width: 350px) {
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .fatiha-text {
+        font-size: 20px;
+    }
+
+    .dua-card p {
+        font-size: 18px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- القائمة -->
+
+<nav>
+
+<div class="logo">
+عن روح جدتي مريم
+</div>
+
+<div>
+<a href="#home">الرئيسية</a>
+<a href="#fatiha">الفاتحة</a>
+<a href="#duas">الأدعية</a>
+</div>
+
+</nav>
+
+
+<!-- الواجهة الرئيسية -->
+
+<header class="hero" id="home">
+
+<h1>
+عن روح جدتي مريم علي شحادة الناطور
+</h1>
+
+<p>
+رحمكِ الله يا جدتي وأسكنكِ فسيح جناته
+</p>
+
+</header>
+
+
+<!-- سورة الفاتحة -->
+
+<section class="fatiha-section" id="fatiha">
+
+<div class="section-title">
+
+<h2>سورة الفاتحة</h2>
+
+<div class="line"></div>
+
+<p>عن روح جدتي مريم علي الناطور</p>
+
+</div>
+
+<div class="fatiha-card">
+
+<p class="fatiha-intro">
+بسم الله الرحمن الرحيم
+</p>
+
+<p class="fatiha-text">
+
+الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+
+<br><br>
+
+الرَّحْمَٰنِ الرَّحِيمِ
+
+<br><br>
+
+مَالِكِ يَوْمِ الدِّينِ
+
+<br><br>
+
+إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ
+
+<br><br>
+
+اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ
+
+<br><br>
+
+صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ
+
+<br>
+
+غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ
+
+</p>
+
+<div class="fatiha-end">
+آمين
+</div>
+
+</div>
+
+<p class="fatiha-note">
+نسأل الله أن يتقبل منا الدعاء وأن يرحمها ويغفر لها
+</p>
+
+</section>
+
+
+<!-- الأدعية العشرة -->
+
+<section id="duas">
+
+<div class="section-title">
+
+<h2>أدعية لجدتي مريم</h2>
+
+<div class="line"></div>
+
+<p>
+اللهم اجعل هذه الأدعية رحمةً ومغفرةً لها
+</p>
+
+</div>
+
+
+<div class="duas">
+
+
+<div class="dua-card">
+
+<span class="dua-number">الدعاء الأول</span>
+
+<h3>دعاء الرحمة</h3>
+
+<p>
+اللهم ارحم جدتي مريم رحمةً واسعة، واغفر لها ذنوبها، واجعل قبرها روضةً من رياض الجنة، وأسكنها فسيح جناتك.
+</p>
+
+</div>
+
+
+<div class="dua-card">
+
+<span class="dua-number">الدعاء الثاني</span>
+
+<h3>دعاء نور القبر</h3>
+
+<p>
+اللهم نوّر قبر جدتي مريم، وآنس وحشتها، واجعل لها فيه نوراً وطمأنينةً وسكينة، وافتح لها باباً إلى الجنة.
+</p>
+
+</div>
+
+
+<div class="dua-card">
+
+<span class="dua-number">الدعاء الثالث</span>
+
+<h3>دعاء المغفرة</h3>
+
+<p>
+اللهم اغفر لجدتي مريم وارفع درجتها في المهديين، واخلفها في عقبها في الغابرين، واغفر لنا ولها يا رب العالمين.
+</p>
+
+</div>
+
+
+<div class="dua-card">
+
+<span class="dua-number">الدعاء الرابع</span>
+
+<h3>دعاء الجنة</h3>
+
+<p>
+اللهم اجعل جدتي مريم من أهل الفردوس الأعلى، واجمعها بالصالحين، وارزقها لذة النظر إلى وجهك الكريم.
+</p>
+
+</div>
+
+
+<div class="dua-card">
+
+<span class="dua-number">الدعاء الخامس</span>
+
+<h3>دعاء الرحمة الواسعة</h3>
+
+<p>
+اللهم ارحمها فوق الأرض وتحت الأرض ويوم العرض عليك، اللهم اجعلها في نعيم دائم لا ينقطع.
+</p>
+
+</div>
+
+
+<div class="dua-card">
+
+<span class="dua-number">الدعاء السادس</span>
+
+<h3>دعاء العفو</h3>
+
+<p>
+اللهم إن جدتي مريم في ذمتك وحبل جوارك، فقها فتنة القبر وعذاب النار، وأنت أهل الوفاء والحق، فاغفر لها وارحمها.
+</p>
+
+</div>
+
+
+<div class="dua-card">
+
+<span class="dua-number">الدعاء السابع</span>
+
+<h3>دعاء الراحة والسكينة</h3>
+
+<p>
+اللهم أبدل جدتي داراً خيراً من دارها، وأهلاً خيراً من أهلها، وأدخلها الجنة، وأعذها من عذاب القبر وعذاب النار.
+</p>
+
+</div>
+
+
+<div class="dua-card">
+
+<span class="dua-number">الدعاء الثامن</span>
+
+<h3>دعاء رفع الدرجات</h3>
+
+<p>
+اللهم ارفع مقام جدتي مريم في عليين، واجعل كتابها في عليين، وثقّل بالحسنات ميزانها، واجعلها من أهل رضوانك.
+</p>
+
+</div>
+
+
+<div class="dua-card">
+
+<span class="dua-number">الدعاء التاسع</span>
+
+<h3>دعاء الاشتياق</h3>
+
+<p>
+اللهم إني أشتاق إلى جدتي مريم، فاجعل شوقي لها دعاءً لا ينقطع، وارحمها رحمةً تطمئن بها روحها، واجمعني بها في جنات النعيم.
+</p>
+
+</div>
+
+
+<div class="dua-card">
+
+<span class="dua-number">الدعاء العاشر</span>
+
+<h3>دعاء شامل</h3>
+
+<p>
+اللهم ارحم جدتي مريم علي شحادة الناطور، واغفر لها، واعفُ عنها، وأكرم نزلها، ووسّع مدخلها، واجعل الجنة دارها ومستقرها.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- الدعاء الختامي -->
+
+<section class="final-dua">
+
+<h2>اللهم ارحم جدتي</h2>
+
+<div class="line"></div>
+
+<p>
+اللهم إنها غابت عن أعيننا ولم تغب عن قلوبنا، اللهم إنا نسألك أن ترحمها وتغفر لها، وأن تجعل قبرها روضةً من رياض الجنة، وأن تنير لها طريقها، وتسكنها الفردوس الأعلى بغير حساب ولا سابق عذاب.
+</p>
+
+<p>
+اللهم اجعل كل دعاءٍ لها نوراً ورحمةً ومغفرة.
+</p>
+
+</section>
+
+
+<!-- نهاية الموقع -->
+
+<footer>
+
+<p>
+عن روح جدتي <span>مريم علي الناطور</span>
+</p>
+
+<p>
+عمل: يامن محمد المدلل
+</p>
+
+</footer>
+
+
+</body>
+</html>
